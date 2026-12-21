@@ -14,7 +14,7 @@ lazy_importer==0.1.0
 packaging==26.4
 pluggy==1.7.0
 Pygments==2.21.0
-pyparsing==3.3.3
+pyparsing==3.3.4
 toml==0.10.2
 tomli==2.5.0
 typing-extensions==4.16.0
