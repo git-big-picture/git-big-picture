@@ -13,7 +13,7 @@ iniconfig==2.3.1
 lazy_importer==0.1.0
 packaging==26.4
 pluggy==1.7.0
-Pygments==2.21.0
+Pygments==2.21.1
 pyparsing==3.3.4
 toml==0.10.2
 tomli==2.5.0
